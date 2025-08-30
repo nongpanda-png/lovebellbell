@@ -1,0 +1,61 @@
+body, html {
+  height: 100%;
+  margin: 0;
+  font-family: 'Prompt', sans-serif;
+}
+
+.background {
+  background: url('bg.png') no-repeat center center;
+  background-size: cover;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  background: rgba(255,255,255,0.6);
+  border-radius: 24px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.15);
+  padding: 32px 24px;
+  max-width: 400px;
+  text-align: center;
+  position: relative;
+}
+
+.image-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.circle-img {
+  width: 260px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+
+.text {
+  font-size: 1.1rem;
+  color: #333;
+  line-height: 1.7;
+}
+
+.answer-btn {
+  background: #ffcdd2;
+  border: none;
+  border-radius: 30px;
+  padding: 18px 50px;
+  font-size: 1.3rem;
+  color: #333;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  transition: background 0.2s;
+}
+
+.answer-btn:hover {
+  background: #ffb6b6;
+}
